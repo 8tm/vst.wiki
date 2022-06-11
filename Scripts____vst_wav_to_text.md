@@ -1,4 +1,4 @@
-## MTS WAV to TEXT (mts_wav_to_text)
+## WAV to TEXT (vst_wav_to_text)
 
 This script is designed to create training and validation files from words spoken in WAV files.<br>
 For many reasons, it is not able to read the words perfectly.<br>
@@ -8,15 +8,15 @@ It is required to check and correct the files again.<br>
 
 ### Help
 ```shell
-mts_wav_to_text -h
-mts_wav_to_text --help
+vst_wav_to_text -h
+vst_wav_to_text --help
 ```
 
-### mts_wav_to_text usage
+### vst_wav_to_text usage
 ```shell
-mts_wav_to_text -i input_folder_path -o output_folder_path --language Polish -v -p 13
-mts_wav_to_text -i wav/ -o . --language English -p 15
-mts_wav_to_text -i . -o ../
+vst_wav_to_text -i input_folder_path -o output_folder_path --language Polish -v -p 13
+vst_wav_to_text -i wav/ -o . --language English -p 15
+vst_wav_to_text -i . -o ../
 ```
 
 ### Params:
@@ -58,9 +58,9 @@ Currently supported languages:
 - German
 
 #### -p / --percent
-Description: Set validation percentage (1-99 percent) to change number of lines which will moved from training file to validation file.<br> 
+Description: Set validation percentage (0-99 percent) to change number of lines which will moved from training file to validation file.<br> 
 Required: No<br>
-Default: 5%<br>
+Default: 0%<br>
 
 #### -v / --verbose
 Description: Show information while the script is running.<br> 
