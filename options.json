@@ -2,14 +2,15 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "![AngularJS](https://github.com/8tm/vst/wiki/vst_menu.png)\n\n{{{subitems}}}\n"
+    "category-1": "![AngularJS](https://github.com/8tm/vst/wiki/vst_menu.jpg)\n\n{{{subitems}}}\n"
   },
   "rules": {
     "order": [
       "Home.md",
       "Scripts.md",
       "Scripts____vst_audio_to_wav.md",
-      "Scripts____vst_wav_to_text.md"
+      "Scripts____vst_wav_to_text.md",
+      "Scripts____vst_en_to_pl.md"
     ]
   },
   "separator": "____",
