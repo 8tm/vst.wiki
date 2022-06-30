@@ -1,4 +1,4 @@
-## EN to PL (vst_en_to_pl)
+## EN to PL (vst-en-to-pl)
 
 This script is designed to convert english training/validation text files to IPA phonemes.
 Next phonemes are changed using en_to_pl.py translation file and IPA is replaced with polish letters/words.
@@ -15,15 +15,15 @@ This file will be updated by me and by other people so if it's almost empty - th
 
 ### Help
 ```shell
-vst_en_to_pl -h
-vst_en_to_pl --help
+vst-en-to-pl -h
+vst-en-to-pl --help
 ```
 
 ### Usage
 ```shell
-vst_en_to_pl -i input_txt_file_path -o output_txt_file_path --dialect "en-us" --translation http://server.com/path/to/en_to_pl.py -v
-vst_en_to_pl -i /path/to/input/list_train.txt -o /path/to/output/list_train.txt -d "en-gb" -t http://server.com/path/to/en_to_pl.py -v
-vst_en_to_pl -i . -o ../ -v
+vst-en-to-pl -i input_txt_file_path -o output_txt_file_path --dialect "en-us" --translation http://server.com/path/to/en_to_pl.py -v
+vst-en-to-pl -i /path/to/input/list_train.txt -o /path/to/output/list_train.txt -d "en-gb" -t http://server.com/path/to/en_to_pl.py -v
+vst-en-to-pl -i . -o ../ -v
 ```
 
 ### Params:

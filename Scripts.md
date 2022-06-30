@@ -1,7 +1,7 @@
 # VST Scripts
 
-Currently, the [VST](https://github.com/8tm/vst) repository contains following scripts:
+Currently, the [VST](https://github.com/8tm/vst) repository contains following tools:
 
-- Audio to WAV ([vst_audio_to_wav](Scripts____vst_audio_to_wav.md))
-- WAV to TEXT ([vst_wav_to_text](Scripts____vst_wav_to_text.md))
-- EN to PL ([vst_en_to_pl](Scripts____vst_en_to_pl.md))
+- Audio to WAV converter ([vst-audio-to-wav](Scripts____vst-audio-to-wav.md))
+- WAV to TEXT converter ([vst-wav-to-text](Scripts____vst-wav-to-text.md))
+- EN to PL converter ([vst-en-to-pl](Scripts____vst-en-to-pl.md))

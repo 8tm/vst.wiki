@@ -21,5 +21,6 @@ VST released versions can be found [here](https://pypi.org/project/vst/#history)
 ```shell
 pip install vst
 pip install vst=={VERSION}
-pip install vst==22.6.25
+pip install vst==22.6.28
+pip install vst==22.6.11-4
 ```

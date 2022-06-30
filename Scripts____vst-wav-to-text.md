@@ -1,4 +1,4 @@
-## WAV to TEXT (vst_wav_to_text)
+## WAV to TEXT (vst-wav-to-text)
 
 This script is designed to create training and validation files from words spoken in WAV files.<br>
 For many reasons, it is not able to read the words perfectly.<br>
@@ -8,15 +8,15 @@ It is required to check and correct the files again.<br>
 
 ### Help
 ```shell
-vst_wav_to_text -h
-vst_wav_to_text --help
+vst-wav-to-text -h
+vst-wav-to-text --help
 ```
 
 ### vst_wav_to_text usage
 ```shell
-vst_wav_to_text -i input_folder_path -o output_folder_path --language Polish -v -p 13
-vst_wav_to_text -i wav/ -o . --language English -p 15
-vst_wav_to_text -i . -o ../
+vst-wav-to-text -i input_folder_path -o output_folder_path --language Polish -v -p 13
+vst-wav-to-text -i wav/ -o . --language English -p 15
+vst-wav-to-text -i . -o ../
 ```
 
 ### Params:
@@ -57,10 +57,22 @@ Currently supported languages:
 - English
 - German
 
+#### -m / --multi
+Description: Additional add voice ID (|0) at the end of each line<br>
+Required: No<br>
+default: off<br>
+
+
 #### -p / --percent
 Description: Set validation percentage (0-99 percent) to change number of lines which will moved from training file to validation file.<br> 
 Required: No<br>
 Default: 0%<br>
+
+#### -s / --short-paths
+Description: Use shorted paths (parent_folder/filename.wav) instead of full paths<br>
+Required: No<br>
+default: off<br>
+
 
 #### -v / --verbose
 Description: Show information while the script is running.<br> 

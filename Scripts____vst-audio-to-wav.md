@@ -1,4 +1,4 @@
-## Audio to WAV (vst_audio_to_wav) 
+## Audio to WAV (vst-audio-to-wav) 
 
 This script was created to convert audio files to WAV format (mono, 22050 Hz).
 
@@ -23,15 +23,15 @@ The script searches for files with the following extensions and converts them to
 
 ### Help
 ```shell
-vst_audio_to_wav -h
-vst_audio_to_wav --help
+vst-audio-to-wav -h
+vst-audio-to-wav --help
 ```
 
 ### vst_audio_to_wav usage
 ```shell
-vst_audio_to_wav -i input_folder_path -o output_folder_path -v -r -t
-vst_audio_to_wav -i wav/ -o . -r
-vst_audio_to_wav -i . -o ../output -t
+vst-audio-to-wav -i input_folder_path -o output_folder_path -v -r -t
+vst-audio-to-wav -i wav/ -o . -r
+vst-audio-to-wav -i . -o ../output -t
 ```
 
 ### Params:
