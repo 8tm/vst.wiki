@@ -42,6 +42,12 @@ folder_name
 .
 ```
 
+#### -e / --error
+Description: Delete files for which the transcription cannot be recognized<br>
+Required: No<br>
+Default: off<br>
+
+
 #### -r / --recursive
 Description: Find files also in subdirectories of input path<br>
 Required: No<br>
@@ -73,6 +79,12 @@ Description: Use shorted paths (parent_folder/filename.wav) instead of full path
 Required: No<br>
 default: off<br>
 
+#### -t / --time
+Description: Delete files that are outside the given time range (i.e: 2.1-7.5 seconds)<br>
+Required: No<br>
+default: off<br>
+format: minumum[.miliseconds]-maximum[.miliseconds]
+example: 2-6 or 2.1-7 or 2.1-7.3 or 2-10.3
 
 #### -v / --verbose
 Description: Show information while the script is running.<br> 
